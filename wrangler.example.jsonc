@@ -1,0 +1,48 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lincross",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2025-05-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true
+  },
+  // Optional: bind your own custom domain for Cloudflare Edge acceleration
+  // "routes": [
+  //   {
+  //     "pattern": "share.example.com",
+  //     "custom_domain": true
+  //   }
+  // ],
+  "assets": {
+    "directory": "./dist/client",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/raw/*"]
+  },
+  "triggers": {
+    "crons": ["*/15 * * * *"]
+  },
+  "vars": {
+    "MAX_TOTAL_STORAGE_MB": "2048",
+    "MAX_FILE_SIZE_MB": "100",
+    "MAX_BUNDLE_SIZE_MB": "200",
+    "MAX_FILES_PER_SHARE": "20",
+    "DEFAULT_EXPIRE_HOURS": "12",
+    "MAX_EXPIRE_HOURS": "72",
+    "AUTH_COOKIE_DAYS": "30"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lincross-db",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "lincross-files"
+    }
+  ]
+}
