@@ -22,15 +22,48 @@
 </p>
 
 <p>
+  <a href="#-界面预览">界面预览</a> ·
   <a href="#-核心亮点">核心亮点</a> ·
-  <a href="#-系统架构">系统架构</a> ·
   <a href="#-双密码空间隔离">双密码隔离</a> ·
+  <a href="#-系统架构">系统架构</a> ·
   <a href="#-快速部署">快速部署</a> ·
-  <a href="#-配置项参考">配置项</a> ·
-  <a href="#-api-一览">API 一览</a>
+  <a href="#-配置项参考">配置项</a>
 </p>
 
 </div>
+
+---
+
+## 📸 界面预览
+
+> 原生支持 **浅色 / 深色模式** 自动跟随与一键切换，搭配 60fps 物理弹簧过渡动效。
+
+<p align="center">
+  <img src="./docs/screenshots/01-send-dark.png" alt="Lincross 深色模式 — 多文件拖拽与 8MB 分片并发上传工作台" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./docs/screenshots/03-share-qr-light.png" alt="发送成功 — 6位防混淆口令与高清二维码" width="100%" />
+      <p align="center"><sub><strong>口令与高清二维码</strong> · 一键复制 / 存图 / 全屏放大</sub></p>
+    </td>
+    <td width="50%">
+      <img src="./docs/screenshots/02-cloud-drawer-dark.png" alt="跨设备云端记录抽屉与 R2 配额监控" width="100%" />
+      <p align="center"><sub><strong>跨设备云端记录</strong> · 双密码空间隔离 / 2 GiB 安全配额池</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="./docs/screenshots/04-pickup-files-light.png" alt="多文件合集取件页与浏览器端 ZIP 打包" width="100%" />
+      <p align="center"><sub><strong>多文件合集取件</strong> · 在线安全预览 / 浏览器端一键打包 ZIP</sub></p>
+    </td>
+    <td width="50%">
+      <img src="./docs/screenshots/05-clipboard-dark.png" alt="在线粘贴板 Markdown 渲染与多端协同编辑" width="100%" />
+      <p align="center"><sub><strong>在线粘贴板</strong> · Markdown 渲染 / 多端编辑同步 / Raw 直链</sub></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
